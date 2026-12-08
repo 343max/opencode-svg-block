@@ -16,10 +16,6 @@
     "test": "vitest run",
     "typecheck": "tsc --noEmit"
   },
-  "dependencies": {
-    "@opencode/plugin": "2.4.4",
-    "dompurify": "^3.2.0"
-  },
   "devDependencies": {
     "@types/node": "^22.0.0",
     "jsdom": "^26.0.0",
@@ -27,7 +23,9 @@
     "typescript": "^5.7.0",
     "vite": "^7.0.0",
     "vite-plugin-solid": "^2.11.0",
-    "vitest": "^3.0.0"
+    "vitest": "^3.0.0",
+    "@opencode/plugin": "2.4.4",
+    "dompurify": "^3.2.0"
   },
   "description": "Render ```svg fenced code blocks as SVG in OpenCode Desktop sessions",
   "keywords": [
@@ -36,10 +34,10 @@
     "svg",
     "diagram"
   ],
-  "license": "MIT",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/343max/opencode-svg-block.git"
   },
-  "homepage": "https://github.com/343max/opencode-svg-block#readme"
+  "homepage": "https://github.com/343max/opencode-svg-block#readme",
+  "license": "MIT"
 }
