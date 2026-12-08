@@ -132,12 +132,15 @@ instead of half-drawn markup.
 
 ```sh
 npm install
-npm run build       # writes dist/gui-experimental.cjs
+npm run bundle      # writes dist/gui-experimental.cjs
 npm test            # vitest + jsdom, sanitizer behaviour
 npm run typecheck   # tsc --noEmit
 ```
 
-Run `npm run build` before committing source changes: `dist/gui-experimental.cjs` is what the app loads, and it is
+The build script is named `bundle` rather than `build` on purpose: OpenCode 2.4.6 tries to run a Git package's
+`build` script during `opencode plugin add`, and its embedded npm then fails. Any other script name installs fine.
+
+Run `npm run bundle` before committing source changes: `dist/gui-experimental.cjs` is what the app loads, and it is
 checked in.
 
 Visual harness for the sanitizer and styles, in a real browser:

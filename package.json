@@ -12,7 +12,7 @@
     "dist"
   ],
   "scripts": {
-    "build": "vite build",
+    "bundle": "vite build",
     "test": "vitest run",
     "typecheck": "tsc --noEmit"
   },
