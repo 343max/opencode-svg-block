@@ -11,12 +11,30 @@ plugin package.
 ## Requirements
 
 - OpenCode Desktop 2.4.x. The GUI plugin API is experimental and Desktop-only; the TUI still shows the code.
-- A build of `dist/gui-experimental.cjs` (run `npm run build`; it is not committed by default).
+- The prebuilt `dist/gui-experimental.cjs` is committed, so installing from Git needs no build step.
 
 ## Install
 
-Add the plugin directory to the `plugins` array in your **global** `opencode.json(c)` (the Desktop app reads GUI parts
-from there):
+The repository is private, so install it from a machine that has GitHub access (the Git credentials you already use are
+enough):
+
+```sh
+opencode plugin add github:343max/opencode-svg-block
+```
+
+That installs the package into the global plugin store and adds it to `~/.config/opencode/opencode.json(c)`, which is
+what the Desktop app reads GUI parts from.
+
+Follow the `main` branch to pick up new versions automatically:
+
+```sh
+opencode plugin add github:343max/opencode-svg-block#main
+```
+
+A bare repository spec stays at the installed version; update it yourself with `opencode plugin update
+opencode-svg-block`. Remove it with `opencode plugin remove opencode-svg-block`.
+
+For local development, point at the working copy instead:
 
 ```jsonc
 {
@@ -119,6 +137,9 @@ npm test            # vitest + jsdom, sanitizer behaviour
 npm run typecheck   # tsc --noEmit
 ```
 
+Run `npm run build` before committing source changes: `dist/gui-experimental.cjs` is what the app loads, and it is
+checked in.
+
 Visual harness for the sanitizer and styles, in a real browser:
 
 ```sh
@@ -138,6 +159,7 @@ src/svg.css        block layout
 test/              sanitizer tests
 preview/           standalone browser harness
 examples/demo.md   copy-pasteable SVG blocks
+dist/gui-experimental.cjs   prebuilt GUI bundle (committed)
 docs/screenshot.png
 ```
 

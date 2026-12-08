@@ -36,5 +36,10 @@
     "svg",
     "diagram"
   ],
-  "license": "MIT"
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/343max/opencode-svg-block.git"
+  },
+  "homepage": "https://github.com/343max/opencode-svg-block#readme"
 }
