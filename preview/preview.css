@@ -1,0 +1,106 @@
+.svg-block {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 4px;
+  min-height: 32px;
+}
+
+.svg-block > svg {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  max-height: 70vh;
+  color: inherit;
+}
+
+/* Page chrome, not part of the plugin. */
+:root {
+  color-scheme: light dark;
+  font: 14px/1.5 Inter, system-ui, sans-serif;
+}
+
+body {
+  margin: 0;
+  padding: 24px;
+  background: #f6f6f7;
+  color: #1f2328;
+}
+
+@media (prefers-color-scheme: dark) {
+  body {
+    background: #16181d;
+    color: #e6e8ec;
+  }
+}
+
+h1 {
+  font-size: 20px;
+  margin: 0 0 4px;
+}
+
+.lede {
+  margin: 0 0 20px;
+  opacity: 0.7;
+}
+
+#checks {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 24px;
+  display: grid;
+  gap: 4px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 12px;
+}
+
+#checks .ok::before {
+  content: "✓ ";
+  color: #16a34a;
+}
+
+#checks .fail {
+  color: #dc2626;
+  font-weight: 700;
+}
+
+#checks .fail::before {
+  content: "✗ ";
+}
+
+.sample {
+  border: 1px solid rgba(127, 127, 127, 0.3);
+  border-radius: 12px;
+  padding: 16px;
+  margin: 0 0 16px;
+  background: rgba(127, 127, 127, 0.04);
+}
+
+.sample h2 {
+  font-size: 14px;
+  margin: 0 0 2px;
+}
+
+.sample header p {
+  margin: 0 0 12px;
+  font-size: 12px;
+  opacity: 0.65;
+}
+
+.stage {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.stage .svg-block {
+  background: #fff;
+  border: 1px solid rgba(127, 127, 127, 0.25);
+  border-radius: 8px;
+  color: #1f2328;
+}
+
+.stage .svg-block.dark {
+  background: #1e1f24;
+  color: #e6e8ec;
+}
